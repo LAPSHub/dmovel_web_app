@@ -14,7 +14,7 @@ Escolha sua plataforma e mergulhe de cabeça. A versão mais recente está sempr
 | 🤖 **Android** | Usuários finais (versão estável) | [**DMovel.apk**](https://github.com/LAPSHub/dmovel_web_app/releases/download/v1.2.8%2B92-android/DMovel.apk) |
 | 🧑‍💻 **Android (Dev)** | Desenvolvedores e testadores | [**DMovel-Dev.apk**](https://github.com/LAPSHub/dmovel_web_app/releases/download/v1.2.8%2B92-android/DMovel-Dev.apk) |
 | 🍏 **iOS** | Usuários finais (versão estável) | [**dmovelapp.ipa**](#) |
-| 🧑‍💻 **iOS (Dev)** | Desenvolvedores e testadores | [**DMovel-Dev.ipa**](https://github.com/LAPSHub/dmovel_web_app/releases/download/v1.2.2%2B83-ios/DMovel-Dev.ipa) |
+| 🧑‍💻 **iOS (Dev)** | Desenvolvedores e testadores | [**DMovel-Dev.ipa**](https://github.com/LAPSHub/dmovel_web_app/releases/download/v1.2.8%2B93-ios/DMovel-Dev.ipa) |
 | 🌐 **Web** | Todos (acesso instantâneo) | [**Acessar Versão Web**](https://lapshub.github.io/dmovel_web_app/) |
 
 ---
