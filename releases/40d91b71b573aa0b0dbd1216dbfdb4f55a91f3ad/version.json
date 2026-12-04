@@ -1,0 +1,1 @@
+{"app_name":"dmovelapp","version":"1.2.8","build_number":"99","package_name":"dmovelapp","release_version":"1.2.8+99","git_sha":"40d91b71b573aa0b0dbd1216dbfdb4f55a91f3ad","build_time":"2026-12-04T18:05:14Z","environment":"dev","web_schema":1,"service_worker":"dmovel-sw-v1","offline_manifest":"releases/40d91b71b573aa0b0dbd1216dbfdb4f55a91f3ad/offline-manifest.json"}
